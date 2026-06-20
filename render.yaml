@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: blockball-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: SERVER_NAME
+        value: BlockBall Server
+      - key: SERVER_DESCRIPTION
+        value: Fully 3D Browser Based Multiplayer FPS Platformer
+      - key: MAPFILE
+        value: maps/firstTown.json
